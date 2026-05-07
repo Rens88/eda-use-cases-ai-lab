@@ -1,0 +1,7 @@
+secret_data/
+legacy_code/
+.venv/
+eda_output/
+__pycache__/
+*.pyc
+/simple_eda_example.zip
